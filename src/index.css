@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette from the design specification */
+  --color-brand-primary: #131b2e;       /* Deep student portal navy blue bg */
+  --color-brand-secondary: #ac3400;     /* Selected state / border terracotta orangey red */
+  --color-brand-accent: #fd6b36;        /* Vivid orange for CTA buttons */
+  --color-brand-bg: #f5f3f5;            /* Off-white background */
+  --color-brand-surface: #ffffff;       /* Pure white items */
+  --color-text-primary: #1b1b1d;        /* Main dark text */
+  --color-text-secondary: #45464d;      /* Muted gray text */
+  --color-text-tertiary: #76777d;       /* Muted gray text subheaders */
+  --color-outline-soft: #c6c6cd;        /* Standard subtle border */
+  --color-outline-variant: #e4e2e4;     /* Accent table line / card borders */
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c6c6cd;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a8;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-bg);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle fade in for dashboard view transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

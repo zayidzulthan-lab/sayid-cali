@@ -1,0 +1,6 @@
+{
+  "name": "Inshaar Student Portal",
+  "description": "A pixel-perfect, highly polished student portal for viewing timetables, upcoming exams, pending homework, and recent academic results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
